@@ -1,0 +1,17 @@
+body{
+    font-family: Arial;
+    background-color:#f4f4f4;
+    margin:40px;
+}
+
+h1{
+    color:blue;
+}
+
+h2{
+    color:darkgreen;
+}
+
+p{
+    font-size:18px;
+}
